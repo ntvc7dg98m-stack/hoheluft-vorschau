@@ -287,3 +287,11 @@ details.menu summary,details.lang summary{border:0!important}
 .zsteps h3{margin:0 0 6px;font-size:19px;color:var(--be)}
 @media(max-width:900px){.zsteps{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.zsteps{grid-template-columns:1fr}}
+/* Infoleiste unter dem Slider */
+.infobar{background:#f8eef3;border-bottom:3px solid var(--be);padding:22px 0}
+.ib{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ib h2{font-size:18px;margin:0 0 6px;color:var(--be)}
+.ib p{margin:0;line-height:1.6}
+.ibtel{font-size:20px;font-weight:700;color:var(--be);text-decoration:none}
+.offen{font-size:15px;font-weight:600}.offen.auf{color:#1d6b35}.offen.zu{color:#555}
+@media(max-width:800px){.ib{grid-template-columns:1fr;gap:14px}.infobar{padding:18px 0}}
