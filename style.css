@@ -295,3 +295,14 @@ details.menu summary,details.lang summary{border:0!important}
 .ibtel{font-size:20px;font-weight:700;color:var(--be);text-decoration:none}
 .offen{font-size:15px;font-weight:600}.offen.auf{color:#1d6b35}.offen.zu{color:#555}
 @media(max-width:800px){.ib{grid-template-columns:1fr;gap:14px}.infobar{padding:18px 0}}
+/* Schwerpunkte */
+.focus{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:22px}
+.fcard{display:flex;flex-direction:column;background:#fff;border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 4px 18px rgba(0,0,0,.07);border:2px solid transparent;transition:transform .2s,border-color .2s}
+.fcard:hover,.fcard:focus-visible{transform:translateY(-3px);border-color:#d47f56}
+.fcard img{width:100%;height:170px;object-fit:cover}
+.fcard div{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.fcard h3{margin:0 0 6px;color:var(--be);font-size:20px}
+.fcard p{margin:0 0 10px;flex:1}
+.fcard span{color:var(--be);font-weight:600}
+@media(max-width:1000px){.focus{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.focus{grid-template-columns:1fr}.fcard{flex-direction:row}.fcard img{width:120px;height:auto;min-height:100%}.fcard div{padding:12px 14px}.fcard h3{font-size:18px}}
